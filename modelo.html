@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artes do gabinete</title>
+<meta name="description" content="@@TOTAL@@ artes para a lateral de um PC, acesas por trás pelos LEDs das ventoinhas. Dá para ver cada uma no gabinete e baixar quase todas em 300 dpi.">
+<meta name="theme-color" content="#121116">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Artes do gabinete">
+<meta property="og:description" content="@@TOTAL@@ artes para a lateral de um PC, acesas por trás pelos LEDs das ventoinhas.">
+<meta property="og:url" content="@@SITE@@">
+<meta property="og:image" content="@@SITE@@img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body style="--luz:@@LUZ@@" data-led="aceso" data-vista="pc">
+<header class="topo">
+<h1>Artes do gabinete</h1>
+<nav aria-label="Seções">
+<a href="#todas">Todas</a>
+<a href="#como">Como funciona</a>
+<a href="#creditos">Créditos</a>
+<a href="https://github.com/tiagocunico/artes-gabinete">GitHub</a>
+</nav>
+</header>
+<main>
+<section class="palco" id="palco" aria-label="Arte em destaque">
+<div class="cena">
+<div class="pc">
+<img class="apagado" src="img/apagado.webp" width="1496" height="1400" alt="">
+<img class="aceso" id="aceso" src="img/@@ID@@-pc.webp" width="1496" height="1400" alt="@@NOME@@ na lateral do gabinete, com os LEDs acesos">
+</div>
+<img class="plana" id="plana" src="img/@@ID@@-arte.webp" width="1400" height="1400" alt="@@NOME@@, arte plana" loading="lazy">
+</div>
+<div class="ficha">
+<p class="chamada">Artes para a lateral de um PC, acesas por trás pelos LEDs das ventoinhas.</p>
+<div class="passa">
+<button type="button" id="ant" aria-label="Arte anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+<button type="button" id="prox" aria-label="Próxima arte"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+<span id="conta">1 de @@TOTAL@@</span>
+</div>
+<div aria-live="polite">
+<h2 id="nome">@@NOME@@</h2>
+<p id="desc">@@DESC@@</p>
+<p id="origem" class="origem">@@ORIGEM@@</p>
+</div>
+<div class="ajustes">
+<button type="button" id="led" role="switch" aria-checked="true"><i aria-hidden="true"></i>LEDs</button>
+<div class="vista" role="group" aria-label="Como mostrar a arte">
+<button type="button" data-vista="pc" aria-pressed="true">No PC</button>
+<button type="button" data-vista="plana" aria-pressed="false">Arte plana</button>
+</div>
+</div>
+<div class="leva">
+<a id="baixa" class="principal" href="arte/@@ID@@.jpg" download>Baixar em 300 dpi (@@MB@@ MB)</a>
+<button type="button" id="manda">Compartilhar</button>
+</div>
+</div>
+</section>
+
+<section class="todas" id="todas">
+<h2>Todas as @@TOTAL@@</h2>
+<ul>
+@@TILES@@
+</ul>
+</section>
+
+<section class="como" id="como">
+<div class="camadas" aria-hidden="true">
+<div class="pilha">
+<div class="luz"></div>
+<img id="camada" src="img/@@ID@@-mini.webp" width="480" height="480" alt="">
+<div class="fume"></div>
+</div>
+</div>
+<div class="texto">
+<h2>Como funciona</h2>
+<dl>
+<dt>Na frente, o acrílico fumê</dt>
+<dd>É a lateral original do gabinete, um Cooler Master MasterBox Q500L. Com o PC desligado, ela esconde quase toda a arte.</dd>
+<dt>No meio, a arte</dt>
+<dd>São 33 x 33 cm em material translúcido, presos por dentro com os quatro parafusos do acrílico. Para trocar de arte, é só soltar os parafusos.</dd>
+<dt>Atrás, a luz das ventoinhas</dt>
+<dd>Três ventoinhas com LED e uma barra RGB no alto. Com luz branca, todas as cores aparecem.</dd>
+</dl>
+<h3>Por enquanto, é simulação</h3>
+<p>Nada foi impresso ainda. A forma e a perspectiva foram medidas em fotos do gabinete, e o brilho é estimado. O contorno também não foi conferido na peça: antes de mandar para a gráfica, vale imprimir um teste em papel.</p>
+</div>
+</section>
+
+<section class="creditos" id="creditos">
+<h2>Créditos</h2>
+<dl>
+<dt>Grande Onda em vitral e Japão</dt>
+<dd>Gravuras de Katsushika Hokusai, Utagawa Hiroshige, Utagawa Kuniyoshi, Utagawa Kunisada e Tsukioka Yoshitoshi, em domínio público. Imagens do <a href="https://www.clevelandart.org/open-access">Museu de Arte de Cleveland</a> (CC0) e do <a href="https://commons.wikimedia.org">Wikimedia Commons</a>. As margens foram cortadas e a cor foi reforçada.</dd>
+<dt>Tarô de Night City</dt>
+<dd>This is an unofficial fan work and is not approved/endorsed by CD PROJEKT RED. As cartas, o Afterlife e Cyberpunk 2077 são da CD PROJEKT RED. As cartas originais estão na <a href="https://www.cyberpunk.net/pt-br/tarot">página oficial</a>.</dd>
+<dt>Archaeopteryx</dt>
+<dd><a href="@@COMMONS@@Berlin_Archaeopteryx.jpg">Berlin Archaeopteryx</a>, de Emily Willoughby, @@BYSA@@.</dd>
+<dt>Pterodáctilo</dt>
+<dd><a href="@@COMMONS@@Dinosauria_-_Pterodactylus_elegans.jpg">Dinosauria - Pterodactylus elegans</a>, de Tylwyth Eldar, @@BYSA@@.</dd>
+<dt>Pterodáctilo em relevo</dt>
+<dd><a href="@@COMMONS@@Pterodactylus_Lauer.jpg">Pterodactylus Lauer</a>, de Zissoudisctrucker, @@BYSA@@.</dd>
+<dt>Lírio-do-mar</dt>
+<dd><a href="@@COMMONS@@Werkforum_Dotternhausen-Seirocrinus_subangularis_DSC0750.jpg">Seirocrinus subangularis</a>, de Wuselig, @@BYSA@@.</dd>
+<dt>Ictiossauro</dt>
+<dd><a href="@@COMMONS@@Stenopterygius_sp._-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05240.JPG">Stenopterygius sp.</a>, de Daderot, CC0.</dd>
+<dt>O que mudou nas fotos dos fósseis</dt>
+<dd>Cor âmbar, contraste, luz igualada e enquadramento. Nas bordas, a pedra foi completada com ela mesma, espelhada. Nenhum osso foi desenhado.</dd>
+<dt>Vaporwave</dt>
+<dd><a href="https://clevelandart.org/art/1927.209">Cabeça de Alexandre, o Grande</a>, Museu de Arte de Cleveland, CC0. O fundo foi recortado e as cores mudaram.</dd>
+<dt>Brasil vaporwave</dt>
+<dd><a href="@@COMMONS@@Cristo_Redentor_-_Rio_de_Janeiro,_Brasil.jpg">Cristo Redentor</a>, de Nico Kaiser, <a href="https://creativecommons.org/licenses/by/2.0/deed.pt-br">CC BY 2.0</a>. <a href="@@COMMONS@@006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg">Tucano-toco</a>, de Giles Laurent, @@BYSA@@. Os dois foram recortados e recoloridos, e o tucano está espelhado. As duas artes são @@BYSA@@.</dd>
+<dt>Grécia</dt>
+<dd>Pranchas de <i>Auserlesene griechische Vasenbilder</i>, de Eduard Gerhard, digitalizadas pela <a href="https://digi.ub.uni-heidelberg.de/diglit/gerhard1840bd1">Biblioteca da Universidade de Heidelberg</a>, em domínio público. Ícones do <a href="https://game-icons.net">game-icons.net</a>, de Lorc, Delapouite, Caro Asercion e Lucas, <a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br">CC BY 3.0</a>. As cores foram trocadas.</dd>
+<dt>Fênix, rosácea e carpa</dt>
+<dd>Desenhadas em código para este projeto, com ajuda do Claude, da Anthropic. As montagens e os letreiros das outras artes também.</dd>
+<dt>Letra do site</dt>
+<dd><a href="https://github.com/Omnibus-Type/Saira">Saira</a>, da Omnibus-Type, com <a href="fontes/OFL.txt">licença OFL</a>.</dd>
+</dl>
+<p>Projeto pessoal, sem fins comerciais.</p>
+</section>
+</main>
+<script type="application/json" id="dados">@@DADOS@@</script>
+<script src="app.js"></script>
+</body>
+</html>
