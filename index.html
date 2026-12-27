@@ -25,6 +25,7 @@
 <nav aria-label="Seções">
 <a href="#todas">Todas</a>
 <a href="#como">Como funciona</a>
+<a href="#faca">Faça a sua</a>
 <a href="#creditos">Créditos</a>
 <a href="https://github.com/tiagocunico/artes-gabinete">GitHub</a>
 </nav>
@@ -112,6 +113,26 @@
 </div>
 </section>
 
+<section class="faca" id="faca">
+<div>
+<h2>Faça a sua</h2>
+<p>O repositório traz as medidas deste gabinete, as ferramentas e o passo a passo para o Claude Code criar outras artes, acesas no PC como estas.</p>
+<ol>
+<li>Instale o <a href="https://code.claude.com/docs/en/setup">Claude Code</a>, o <a href="https://git-scm.com/downloads">Git</a> e o <a href="https://www.python.org/downloads/">Python</a> 3.9 ou mais novo.</li>
+<li>Rode no terminal:
+<div class="codigo"><pre id="comandos">git clone --depth 1 https://github.com/tiagocunico/artes-gabinete.git
+cd artes-gabinete
+claude</pre><button type="button" id="copia">Copiar</button></div></li>
+<li>Peça a arte com as suas palavras. Por exemplo: “Faz uma arte com os bichos do Haeckel para a lateral do meu PC.”</li>
+</ol>
+<p>O gabinete é outro? Diga ao Claude. Com uma foto da lateral e as medidas, ele cadastra o modelo e mostra a arte nele.</p>
+</div>
+<figure>
+<img src="exemplos/haeckel/no-pc.webp" width="1496" height="1400" alt="Mosaico com pranchas de Ernst Haeckel, aceso na lateral do gabinete" loading="lazy">
+<figcaption>Feita só com as ferramentas do repositório. A receita está em <a href="https://github.com/tiagocunico/artes-gabinete/tree/main/exemplos/haeckel">exemplos/haeckel</a>.</figcaption>
+</figure>
+</section>
+
 <section class="creditos" id="creditos">
 <h2>Créditos</h2>
 <dl>
@@ -139,6 +160,8 @@
 <dd>Pranchas de <i>Auserlesene griechische Vasenbilder</i>, de Eduard Gerhard, digitalizadas pela <a href="https://digi.ub.uni-heidelberg.de/diglit/gerhard1840bd1">Biblioteca da Universidade de Heidelberg</a>, em domínio público. Ícones do <a href="https://game-icons.net">game-icons.net</a>, de Lorc, Delapouite, Caro Asercion e Lucas, <a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br">CC BY 3.0</a>. As cores foram trocadas.</dd>
 <dt>Fênix, rosácea e carpa</dt>
 <dd>Desenhadas em código para este projeto, com ajuda do Claude, da Anthropic. As montagens e os letreiros das outras artes também.</dd>
+<dt>Exemplo do Haeckel</dt>
+<dd>Pranchas de <i>Kunstformen der Natur</i>, de Ernst Haeckel, 1904, em domínio público, do Wikimedia Commons. Os links estão no <a href="https://github.com/tiagocunico/artes-gabinete/blob/main/exemplos/haeckel/creditos.json">creditos.json</a>.</dd>
 <dt>Letra do site</dt>
 <dd><a href="https://github.com/Omnibus-Type/Saira">Saira</a>, da Omnibus-Type, com <a href="fontes/OFL.txt">licença OFL</a>.</dd>
 </dl>

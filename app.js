@@ -112,6 +112,13 @@
     setTimeout(() => { manda.textContent = 'Compartilhar'; }, 2000);
   });
 
+  const copia = $('copia');
+  copia.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('comandos').textContent); copia.textContent = 'Copiado'; }
+    catch { getSelection().selectAllChildren($('comandos')); copia.textContent = 'Selecionado'; }
+    setTimeout(() => { copia.textContent = 'Copiar'; }, 2000);
+  });
+
   const ini = daUrl();
   if (ini > 0) mostra(ini); else { escreve(artes[0]); document.title = 'Artes do gabinete'; }
 }

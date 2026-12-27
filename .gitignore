@@ -1,1 +1,7 @@
 __pycache__/
+.venv/
+minhas-artes/
+gabinetes/*/conferir.png
+exemplos/*/originais/
+exemplos/*/*.png
+exemplos/*/*.pdf

@@ -1,0 +1,25 @@
+{
+ "nome": "Cooler Master MasterBox Q500L",
+ "conferido": "Medidas tiradas de fotos com trena, com 1 a 2 mm de erro. O contorno não foi conferido na peça.",
+ "folha": [331, 331],
+ "visivel": [15, 14, 318, 316],
+ "tampado": [[[334, 84], [320, 80], [284, 99], [283, 230], [319, 250.5], [334, 247]]],
+ "areas": [[15, 14, 318, 98], [15, 98, 284, 246]],
+ "faixa": [15, 246, 318, 316],
+ "furos": [[19.8, 8.8], [312.2, 8.8], [312.2, 322.2], [19.8, 322.2]],
+ "foto": "base.webp",
+ "cantos_mm": [[19.8, 8.8], [312.2, 8.8], [312.2, 322.2], [19.8, 322.2]],
+ "cantos_px": [[197.5, 136.7], [1146.6, 176.7], [1079.7, 1429.8], [207.0, 1195.6]],
+ "transmissao": 0.33,
+ "noite": 0.045,
+ "luzes": [
+  {"nome": "baixo", "grupo": "ventoinhas", "lado": "baixo", "forca": 9, "folga": 0.06, "alcance": 0.17, "trecho": [0.02, 0.2, 0.78, 1.0], "queda": 0.7, "difusa": 0.45},
+  {"nome": "tras", "grupo": "ventoinhas", "lado": "esquerda", "forca": 6, "alcance": 0.13, "centro": 0.28, "largura": 0.17, "difusa": 0.25},
+  {"nome": "cima", "grupo": "barra", "lado": "cima", "forca": 5, "folga": 0.05, "alcance": 0.2, "trecho": [-0.02, 0.12, 0.85, 1.02], "queda": 0.6, "difusa": 0.3}
+ ],
+ "sombras": [
+  {"luz": "baixo", "forca": 0.62, "poligono": [[-60, -60], [276, -60], [276, 217], [-60, 217]], "borda": 9},
+  {"luz": "cima", "forca": 0.4, "poligono": [[272, -60], [400, -60], [400, 107], [272, 107]], "borda": 6},
+  {"forca": 0.35, "poligono": [[-60, 186], [267, 186], [267, 224], [-60, 224]], "borda": 10}
+ ]
+}

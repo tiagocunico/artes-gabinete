@@ -1,0 +1,159 @@
+{
+ "site": "https://tiagocunico.github.io/artes-gabinete/",
+ "repo": "https://github.com/tiagocunico/artes-gabinete",
+ "gabinete": "q500l",
+ "artes": [
+  {
+   "id": "vitral-onda",
+   "nome": "Grande Onda em vitral",
+   "desc": "A gravura de Hokusai refeita em vidro e chumbo, com céu escuro e um sol vermelho no oco da onda.",
+   "origem": "Traçada sobre “A Grande Onda de Kanagawa”, de Katsushika Hokusai, em domínio público.",
+   "luz": "#e4b1ff",
+   "baixa": true
+  },
+  {
+   "id": "japao",
+   "nome": "Japão",
+   "desc": "Dezenove gravuras do século XIX, com a Grande Onda em destaque. Os ideogramas dizem ukiyo-e, o nome do estilo.",
+   "origem": "Hokusai, Hiroshige, Kuniyoshi, Kunisada e Yoshitoshi, em domínio público.",
+   "luz": "#ffe0c0",
+   "baixa": true
+  },
+  {
+   "id": "cyberpunk",
+   "nome": "Tarô de Night City",
+   "desc": "As 38 cartas do tarô de Cyberpunk 2077 em uma colagem só, com a logo do Afterlife em verde neon.",
+   "origem": "Trabalho de fã, não oficial, sem aprovação nem apoio da CD PROJEKT RED. As cartas são dela.",
+   "luz": "#ffd097",
+   "baixa": false
+  },
+  {
+   "id": "archaeopteryx",
+   "nome": "Archaeopteryx",
+   "desc": "O exemplar de Berlim, um dos fósseis mais famosos do mundo, em cor de âmbar.",
+   "origem": "Foto de Emily Willoughby. Esta versão também é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#ffa950",
+   "baixa": true
+  },
+  {
+   "id": "vaporwave",
+   "nome": "Vaporwave",
+   "desc": "Sol listrado, grade neon, janelas de Windows 95 e uma cabeça de Alexandre, o Grande.",
+   "origem": "Cena desenhada em código. A estátua é uma foto CC0 do Museu de Arte de Cleveland.",
+   "luz": "#ff9ae9",
+   "baixa": true
+  },
+  {
+   "id": "grecia-azul-santorini",
+   "nome": "Grécia azul: Santorini",
+   "desc": "Cenas de vasos antigos em azul e branco. Embaixo, casas brancas, cúpulas, o mar e o nome da Grécia em grego.",
+   "origem": "Desenhos de vasos gregos do livro de Eduard Gerhard, 1840 a 1858, em domínio público.",
+   "luz": "#8aabff",
+   "baixa": true
+  },
+  {
+   "id": "ictiossauro",
+   "nome": "Ictiossauro",
+   "desc": "Um réptil marinho com a placa de pedra escurecida: só os ossos acendem.",
+   "origem": "Foto de Daderot, CC0.",
+   "luz": "#ffa74f",
+   "baixa": true
+  },
+  {
+   "id": "vaporwave-brasil",
+   "nome": "Brasil vaporwave: entardecer",
+   "desc": "Cristo Redentor na frente do sol listrado, tucano, orelhão, Pão de Açúcar e o calçadão de Copacabana em neon.",
+   "origem": "Cristo de Nico Kaiser e tucano de Giles Laurent; o resto é desenhado em código. Esta versão é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#ff99ce",
+   "baixa": true
+  },
+  {
+   "id": "grecia-trabalhos",
+   "nome": "Grécia: doze trabalhos",
+   "desc": "Cenas de vasos antigos na cor da argila, com os doze trabalhos de Hércules embaixo. O letreiro diz Héracles, em grego.",
+   "origem": "Desenhos de vasos gregos do livro de Eduard Gerhard, 1840 a 1858, em domínio público.",
+   "luz": "#ffa353",
+   "baixa": true
+  },
+  {
+   "id": "vitral-fenix",
+   "nome": "Fênix em vitral",
+   "desc": "Asas abertas na frente do sol, cauda com olhos de pavão e labaredas embaixo.",
+   "origem": "Desenhada em código, sem imagem de fora.",
+   "luz": "#f8b1ff",
+   "baixa": true
+  },
+  {
+   "id": "pterodactilo",
+   "nome": "Pterodáctilo",
+   "desc": "O esqueleto na placa de pedra, com o bico comprido no alto.",
+   "origem": "Foto de Tylwyth Eldar. Esta versão também é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#ffab4e",
+   "baixa": true
+  },
+  {
+   "id": "vaporwave-brasil-tropical",
+   "nome": "Brasil vaporwave: tropical",
+   "desc": "A mesma cena em verde, amarelo e azul.",
+   "origem": "Cristo de Nico Kaiser e tucano de Giles Laurent; o resto é desenhado em código. Esta versão é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#d3ff98",
+   "baixa": true
+  },
+  {
+   "id": "grecia-odisseia",
+   "nome": "Grécia: Odisseia",
+   "desc": "As cenas dos vasos com o nome Odisseia em grego, um navio e um friso de ondas.",
+   "origem": "Desenhos de vasos gregos do livro de Eduard Gerhard, 1840 a 1858, em domínio público.",
+   "luz": "#ffa354",
+   "baixa": true
+  },
+  {
+   "id": "vitral-rosacea",
+   "nome": "Rosácea em vitral",
+   "desc": "Uma janela redonda de catedral, com pétalas e flores, sobre losangos cor de vinho.",
+   "origem": "Desenhada em código, sem imagem de fora.",
+   "luz": "#ff89ab",
+   "baixa": true
+  },
+  {
+   "id": "pterodactilo-relevo",
+   "nome": "Pterodáctilo em relevo",
+   "desc": "Outro exemplar, com os ossos saltando da pedra.",
+   "origem": "Foto de Zissoudisctrucker. Esta versão também é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#ff9740",
+   "baixa": true
+  },
+  {
+   "id": "vitral-carpa",
+   "nome": "Carpa neon em vitral",
+   "desc": "Uma carpa mecânica gigante entre as torres de uma cidade, com lua amarela e reflexos na água.",
+   "origem": "Desenhada em código, sem imagem de fora.",
+   "luz": "#ffb3e2",
+   "baixa": true
+  },
+  {
+   "id": "grecia-azul-trabalhos",
+   "nome": "Grécia azul: doze trabalhos",
+   "desc": "A versão azul e branca, com os trabalhos de Hércules embaixo.",
+   "origem": "Desenhos de vasos gregos do livro de Eduard Gerhard, 1840 a 1858, em domínio público.",
+   "luz": "#92abff",
+   "baixa": true
+  },
+  {
+   "id": "lirio",
+   "nome": "Lírio-do-mar",
+   "desc": "Parece planta, mas é um animal, parente da estrela-do-mar.",
+   "origem": "Foto de Wuselig. Esta versão também é <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br\">CC BY-SA 4.0</a>.",
+   "luz": "#ff923c",
+   "baixa": true
+  },
+  {
+   "id": "grecia-azul-odisseia",
+   "nome": "Grécia azul: Odisseia",
+   "desc": "A versão azul e branca, com o navio e as ondas.",
+   "origem": "Desenhos de vasos gregos do livro de Eduard Gerhard, 1840 a 1858, em domínio público.",
+   "luz": "#92abff",
+   "baixa": true
+  }
+ ]
+}

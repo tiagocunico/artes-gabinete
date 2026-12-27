@@ -1,0 +1,23 @@
+{
+ "gabinete": "q500l",
+ "gama": 0.62,
+ "blocos": [
+  [
+   {"img": "originais/Anemonas.jpg", "recorte": [0.02, 0.28, 0.98, 0.98], "peso": 1.3},
+   {"img": "originais/Conchas.jpg", "recorte": [0.18, 0.2, 0.84, 0.7], "peso": 1},
+   {"img": "originais/Beija-flores.jpg", "recorte": [0.02, 0.02, 0.98, 0.62], "peso": 1.5},
+   {"img": "originais/Estrela-serpente.jpg", "recorte": [0.05, 0.13, 0.95, 0.74], "peso": 1.2},
+   {"img": "originais/Tartarugas.jpg", "recorte": [0.02, 0.3, 0.98, 0.98], "peso": 1.2}
+  ],
+  [
+   {"img": "originais/Vermes marinhos.jpg", "recorte": [0.02, 0.02, 0.98, 0.98], "peso": 1.6},
+   {"img": "originais/Radiolarios.jpg", "recorte": [0.2, 0.02, 0.8, 0.62], "peso": 1},
+   {"img": "originais/Sapos.jpg", "recorte": [0.02, 0.02, 0.98, 0.98], "peso": 1.3},
+   {"img": "originais/Esponjas.jpg", "recorte": [0.02, 0.68, 0.98, 0.98], "peso": 0.9},
+   {"img": "originais/Musgos.jpg", "recorte": [0.02, 0.02, 0.98, 0.98], "peso": 1.3},
+   {"img": "originais/Foraminiferos.jpg", "recorte": [0.02, 0.02, 0.98, 0.98], "peso": 1.1},
+   {"img": "originais/Liquens.jpg", "recorte": [0.03, 0.02, 0.97, 0.7], "peso": 1}
+  ]
+ ],
+ "frente": "faixa.svg"
+}

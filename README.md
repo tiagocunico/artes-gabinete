@@ -10,6 +10,29 @@ Lá dá para passar de uma arte para outra, apagar e acender os LEDs, ver a arte
 
 Ainda é simulação: nada foi impresso. O brilho é estimado, e o contorno não foi conferido na peça. Antes de mandar para a gráfica, imprima um teste em papel.
 
+## Faça a sua com o Claude
+
+O repositório já traz as medidas do Q500L, as ferramentas e uma skill que ensina o [Claude Code](https://code.claude.com/docs/en/setup) a criar outras artes. Com o Claude Code, o Git e o Python 3.9 ou mais novo instalados:
+
+```
+git clone --depth 1 https://github.com/tiagocunico/artes-gabinete.git
+cd artes-gabinete
+claude
+```
+
+Depois, peça com as suas palavras:
+
+- "Faz uma arte com os bichos do Haeckel para a lateral do meu PC."
+- "Usa as fotos da pasta tal e monta um mosaico, com o nome da minha banda embaixo."
+- "Mostra esta imagem acesa no meu gabinete, com os LEDs em roxo."
+- "Meu gabinete é outro. Vou te mandar a foto e as medidas."
+
+[![Exemplo: pranchas de Ernst Haeckel acesas no gabinete](exemplos/haeckel/no-pc.webp)](exemplos/haeckel)
+
+O exemplo acima foi feito só com essas ferramentas, e a receita está em [`exemplos/haeckel`](exemplos/haeckel). As imagens vêm de acervos livres, como o Wikimedia Commons, e os créditos são anotados sozinhos. O que você criar fica na pasta `minhas-artes`, que o git ignora.
+
+Sem o Claude, dá para usar os scripts de `ferramentas` direto. O passo a passo é o mesmo, em [`SKILL.md`](.claude/skills/arte-gabinete/SKILL.md).
+
 ## As artes
 
 <!-- galeria -->
@@ -24,6 +47,8 @@ Ainda é simulação: nada foi impresso. O brilho é estimado, e o contorno não
 
 ## Licenças
 
+O código e as instruções têm licença [MIT](LICENSE). As imagens, não.
+
 Cada arte tem uma origem, e a lista completa, com autores e links, está nos [créditos do site](https://tiagocunico.github.io/artes-gabinete/#creditos).
 
 - **CC BY-SA 4.0:** Archaeopteryx, os dois pterodáctilos, lírio-do-mar e os dois Brasil vaporwave. Pode usar e modificar, com crédito e a mesma licença.
@@ -32,10 +57,10 @@ Cada arte tem uma origem, e a lista completa, com autores e links, está nos [cr
 
 ## Mexer no site
 
-É HTML, CSS e JavaScript, sem etapa de compilação. A lista de artes fica no `gerar.py`, e a página, no `modelo.html`:
+É HTML, CSS e JavaScript, sem etapa de compilação. A lista de artes fica no `artes.json`, e a página, no `modelo.html`:
 
 ```
 python gerar.py
 ```
 
-Isso refaz o `index.html` e a galeria acima. Não edite o `index.html` direto. Refazer as imagens exige os originais, que não estão aqui.
+Isso refaz o `index.html` e a galeria acima. Não edite o `index.html` direto. Para pôr uma arte nova, use `python gerar.py nova <arte.png> <id>`.
