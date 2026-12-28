@@ -106,8 +106,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .faca li { margin-bottom: 14px; padding-left: 6px; }
 .faca li::marker { color: var(--luz); font-weight: 600; }
 .codigo { position: relative; margin-top: 10px; background: #1c1a22; border: 1px solid var(--linha); border-radius: 8px; }
-.codigo pre { margin: 0; padding: 16px 100px 16px 18px; overflow-x: auto; font: 15px/1.6 ui-monospace, "Cascadia Mono", Consolas, monospace; }
-.codigo button { position: absolute; top: 8px; right: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--linha); border-radius: 6px; background: #1c1a22; font-size: 15px; }
+.codigo pre { margin: 0; padding: 14px 18px; font: 15px/1.6 ui-monospace, "Cascadia Mono", Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.codigo button { margin: 0 18px 14px; min-height: 40px; padding: 0 14px; border: 1px solid var(--linha); border-radius: 6px; background: #1c1a22; font-size: 15px; }
 .codigo button:hover { border-color: var(--luz); }
 .faca figure { margin: 0; }
 .faca img { display: block; width: 100%; height: auto; }
@@ -131,8 +131,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .chamada { margin-bottom: 16px; font-size: 15px; }
   .todas ul { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 20px 14px; }
   .como, .faca { grid-template-columns: minmax(0, 1fr); padding-top: 80px; }
-  .codigo pre { padding: 14px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
-  .codigo button { position: static; margin: 0 14px 14px; }
+  .codigo pre { font-size: 14px; }
   .creditos { padding-top: 80px; }
   .creditos dl { columns: 1; }
 }

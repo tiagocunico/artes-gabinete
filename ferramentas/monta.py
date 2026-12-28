@@ -169,7 +169,8 @@ def monta(pasta, q):
     folha = Image.new('RGB', tam, r.get('fundo', '#060404'))
     if r.get('inteira'):
         im = abre(pasta, r['inteira'])
-        print('  imagem inteira com %d ppp' % min(im.width / p['folha'][0] * 25.4, im.height / p['folha'][1] * 25.4))
+        r_ = min(im.width / p['folha'][0], im.height / p['folha'][1]) * 25.4
+        print('  imagem inteira com %d ppp%s' % (r_, '  <- fraca: procure uma maior' if r_ < 200 else ''))
         folha = cobre(im, *tam)
     if r.get('blocos'):
         folha = mosaico(folha, q, p, pasta, r['blocos'])

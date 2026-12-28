@@ -10,7 +10,8 @@ O |n no fim é o máximo de resultados. As imagens vão para <pasta da arte>/ori
 import html, io, json, os, re, sys, time
 import urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+import perfil
 
 Image.MAX_IMAGE_PIXELS = None
 UA = 'busca-de-imagens/1.0 (script em Python, uso pessoal)'
@@ -112,7 +113,7 @@ def procura(saida, termos):
         print('!! %d miniaturas não abriram e ficaram de fora' % (len(L) - len(P)))
     C, cw, ch = 7, 260, 292
     F = Image.new('RGB', (C * cw, max(1, -(-len(P) // C)) * ch), (25, 25, 30))
-    d, ft = ImageDraw.Draw(F), ImageFont.load_default(13)
+    d, ft = ImageDraw.Draw(F), perfil.fonte(13)
     for k, (x, m) in enumerate(P):
         X, Y = k % C * cw, k // C * ch
         F.paste(m, (X + 5, Y + 5))

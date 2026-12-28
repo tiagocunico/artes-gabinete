@@ -23,6 +23,16 @@ def carrega(nome='q500l'):
     return p
 
 
+def fonte(t):
+    """Uma fonte do sistema que tenha acentos. A padrão do Pillow não tem á nem à."""
+    for f in ('segoeui.ttf', 'DejaVuSans.ttf', 'LiberationSans-Regular.ttf', 'Arial.ttf', 'Helvetica.ttc', 'NotoSans-Regular.ttf'):
+        try:
+            return ImageFont.truetype(f, t)
+        except OSError:
+            pass
+    return ImageFont.load_default(t)
+
+
 def livre(p):
     """O próprio caminho ou, se ele já existe, o próximo número livre. Nada é sobrescrito."""
     r, e = os.path.splitext(p)
@@ -45,7 +55,7 @@ def guia(im, p):
         d.polygon([(x * q, y * q) for x, y in t], fill=150)
     im.paste((225, 30, 40), (0, 0), m)
     livre_ = np.asarray(m) == 0
-    d, f = ImageDraw.Draw(im), ImageFont.load_default(17)
+    d, f = ImageDraw.Draw(im), fonte(17)
     for a in p.get('areas', []):
         yy = slice(round(a[1] * q), round(a[3] * q))
         c = np.nonzero(livre_[yy].mean(0) > .9)[0]
